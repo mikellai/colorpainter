@@ -39,6 +39,11 @@
       "id": "people",
       "name": "人物",
       "emoji": "🧑"
+    },
+    {
+      "id": "holidays",
+      "name": "節慶",
+      "emoji": "🎄"
     }
   ],
   "drawings": [
@@ -2478,6 +2483,55 @@
       ],
       "popular": false,
       "addedAt": "2026-11-11"
+    },
+    {
+      "id": "christmas-snowman",
+      "name": "抱著星星的雪人",
+      "category": "holidays",
+      "thumbnail": "drawings/holidays/christmas-snowman.png",
+      "lineArt": "drawings/holidays/christmas-snowman.png",
+      "difficulty": "easy",
+      "tags": [
+        "聖誕節",
+        "雪人",
+        "聖誕樹",
+        "星星"
+      ],
+      "popular": false,
+      "addedAt": "2026-12-18"
+    },
+    {
+      "id": "christmas-reindeer-sleigh",
+      "name": "麋鹿拉雪橇",
+      "category": "holidays",
+      "thumbnail": "drawings/holidays/christmas-reindeer-sleigh.png",
+      "lineArt": "drawings/holidays/christmas-reindeer-sleigh.png",
+      "difficulty": "medium",
+      "tags": [
+        "聖誕節",
+        "麋鹿",
+        "雪橇",
+        "禮物"
+      ],
+      "popular": false,
+      "addedAt": "2026-12-18"
+    },
+    {
+      "id": "christmas-village",
+      "name": "聖誕小村莊",
+      "category": "holidays",
+      "thumbnail": "drawings/holidays/christmas-village.png",
+      "lineArt": "drawings/holidays/christmas-village.png",
+      "difficulty": "hard",
+      "tags": [
+        "聖誕節",
+        "村莊",
+        "聖誕樹",
+        "雪人",
+        "薑餅屋"
+      ],
+      "popular": false,
+      "addedAt": "2026-12-18"
     }
   ]
 }
